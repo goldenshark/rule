@@ -3,5 +3,6 @@ payload:
   - DOMAIN-KEYWORD,1password
   - DOMAIN-KEYWORD,apple.com.akadns.net
   - DOMAIN-SUFFIX,apple.com.edgesuite.net
+  - DOMAIN-SUFFIX,airvisual.com
   - IP-ASN,714,no-resolve
   - IP-ASN,6185,no-resolve
