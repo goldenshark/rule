@@ -2,3 +2,4 @@ payload:
   - DOMAIN-KEYWORD,mihoyo
   - DOMAIN-KEYWORD,1password
   - DOMAIN-KEYWORD,apple.com.akadns.net
+  - DOMAIN-SUFFIX,apple.com.edgesuite.net
